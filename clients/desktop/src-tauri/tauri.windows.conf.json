@@ -1,0 +1,15 @@
+{
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Decepticon",
+        "width": 1130,
+        "height": 780,
+        "minWidth": 750,
+        "minHeight": 550,
+        "decorations": false
+      }
+    ]
+  }
+}
